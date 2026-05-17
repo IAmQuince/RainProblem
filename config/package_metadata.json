@@ -1,0 +1,7 @@
+{
+  "package_id": "20260516_04_lfo-shapes",
+  "revision": "R05",
+  "version": "0.5.0",
+  "purpose": "Final pre-GitHub feature pass adding LFO automation, profiles, persistent settings, statistics, classroom mode, and custom shape hit testing.",
+  "launcher_policy": "Main launchers and diagnostics inspect/report/launch only. Optional install scripts are user-initiated."
+}

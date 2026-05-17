@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+
+# Runtime artifacts
+runtime_data/logs/*
+runtime_data/exports/*
+runtime_data/settings/*
+reports/diagnostic_report_*.txt
+screenshots/*.png
+
+# Keep folder placeholders
+!runtime_data/logs/.gitkeep
+!runtime_data/exports/.gitkeep
+!runtime_data/settings/.gitkeep
+!screenshots/README.md
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/

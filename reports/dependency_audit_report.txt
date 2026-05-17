@@ -1,0 +1,11 @@
+{
+  "note": "PySide6 and pygame are optional extras. Headless tests intentionally pass without them.",
+  "optional_runtime_dependencies": {
+    "PySide6_gui": true,
+    "pygame_classic": true,
+    "pytest_dev": true
+  },
+  "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+  "required_runtime_dependencies": [],
+  "status": "PASS"
+}

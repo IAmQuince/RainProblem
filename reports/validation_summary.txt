@@ -1,0 +1,21 @@
+Rain Problem R05 Validation Summary
+===================================
+Package: 20260516_04_lfo-shapes
+Revision: R05
+Version: 0.5.0
+
+PASS compileall src tests tools
+PASS pytest: 24 tests
+PASS structure audit
+PASS dependency audit
+PASS launcher policy audit
+PASS feature inventory check
+PASS requirements trace audit
+PASS repo health audit
+PASS secret scan lite
+PASS run all audits
+PASS headless smoke: 300 frames
+PASS python -m rain_problem --headless --frames 300
+PASS diagnostic report generation
+
+Policy verified: main launchers and diagnostics inspect/report/launch only; no automatic dependency installation, pip upgrade, download, virtual environment creation, or environment modification.

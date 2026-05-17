@@ -1,0 +1,23 @@
+PASS
+{
+  "active_circles": 301,
+  "actual_collisions": 145,
+  "actual_misses": 291,
+  "current_predicted_collisions": 71,
+  "current_predicted_safe": 230,
+  "custom_shape_count": 0,
+  "elapsed_time_s": 5.0,
+  "expired": 420,
+  "false_negative_candidates": 0,
+  "false_positive_candidates": 0,
+  "frames": 300,
+  "height": 600,
+  "hit_rate_percent": 20.111,
+  "per_shape_stats": {},
+  "predicted_collisions": 207,
+  "predicted_safe": 514,
+  "prediction_accuracy_percent": 100.0,
+  "spawned": 721,
+  "target_x": 450.0,
+  "width": 800
+}

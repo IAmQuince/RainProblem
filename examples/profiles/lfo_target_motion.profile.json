@@ -1,0 +1,142 @@
+{
+  "app_name": "Rain Problem",
+  "package_id": "20260516_04_lfo-shapes",
+  "package_version": "0.5.0",
+  "profile_name": "lfo_target_motion",
+  "profile_schema_version": "1.0",
+  "revision": "R05",
+  "saved_at": "2026-05-17T01:53:49",
+  "settings": {
+    "automation": {
+      "channels": [
+        {
+          "amplitude": 300.0,
+          "base_value": 0.0,
+          "clamp_enabled": true,
+          "duty_cycle": 0.5,
+          "enabled": true,
+          "frequency_hz": 0.04,
+          "id": "auto_1",
+          "label": "Automation 1",
+          "max_value": 400,
+          "min_value": -400,
+          "offset": 0.0,
+          "phase_deg": 0.0,
+          "seed": null,
+          "target_path": "simulation.target_speed_px_s",
+          "units": "",
+          "waveform": "triangle"
+        }
+      ],
+      "enable_all": true
+    },
+    "custom_shapes": [],
+    "dependency_policy": {
+      "auto_install_allowed": false
+    },
+    "education": {
+      "classroom_mode": false,
+      "lesson_notes": "Try changing the target speed, spawn density, and obstacle shapes. Watch how the hit-rate and prediction accuracy respond.",
+      "show_formula_panel": true,
+      "show_grid": false,
+      "show_legend": true
+    },
+    "profile_name": "lfo_target_motion",
+    "runtime": {
+      "autosave_settings": false,
+      "diagnostics_on_startup": false,
+      "last_settings_path": null
+    },
+    "schema_version": "1.4",
+    "simulation": {
+      "circle_radius": 5,
+      "circle_speed_px_s": 300.0,
+      "enable_actual_collision_tracking": true,
+      "fps": 60,
+      "max_active_circles": 5000,
+      "prediction_mode": "continuous_swept_interval",
+      "random_seed": null,
+      "spawn_attempts_per_frame": 5,
+      "spawn_probability": 0.5,
+      "target_height": 200,
+      "target_speed_px_s": 180.0,
+      "target_width": 100,
+      "wind_px_s": 0.0
+    },
+    "statistics": {
+      "export_include_particles": true,
+      "export_include_shapes": true,
+      "freeze_statistics": false
+    },
+    "ui": {
+      "autosave_layout": true,
+      "classroom_mode": false,
+      "frontend": "auto",
+      "restore_last_session": true,
+      "theme": "system",
+      "ui_scale": 1.0
+    },
+    "visuals": {
+      "actual_collision_outline_color": [
+        255,
+        255,
+        255
+      ],
+      "background_color": [
+        0,
+        0,
+        0
+      ],
+      "custom_shape_color": [
+        90,
+        160,
+        255
+      ],
+      "false_negative_color": [
+        255,
+        180,
+        0
+      ],
+      "help_background_color": [
+        20,
+        20,
+        20
+      ],
+      "hud_color": [
+        220,
+        220,
+        220
+      ],
+      "overlay_alpha": 0.45,
+      "overlay_color": [
+        120,
+        120,
+        120
+      ],
+      "predicted_collision_color": [
+        255,
+        0,
+        0
+      ],
+      "safe_color": [
+        0,
+        255,
+        0
+      ],
+      "show_help": false,
+      "show_hud": true,
+      "show_prediction_overlay": false,
+      "target_color": [
+        255,
+        255,
+        255
+      ]
+    },
+    "window": {
+      "caption": "Rain Problem - Collision Prediction",
+      "height": 600,
+      "resizable": true,
+      "width": 800
+    }
+  }
+}

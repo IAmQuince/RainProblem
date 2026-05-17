@@ -1,0 +1,37 @@
+REPO HEALTH AUDIT REPORT
+========================================================================
+timestamp: 2026-05-16 22:39:22
+
+PASS README.md
+PASS README_START_HERE.md
+PASS CONTRIBUTING.md
+PASS CODE_OF_CONDUCT.md
+PASS SECURITY.md
+PASS SAFETY.md
+PASS SUPPORT.md
+PASS NOTICE.md
+PASS CITATION.cff
+PASS LICENSE
+PASS .gitignore
+PASS .gitattributes
+PASS .editorconfig
+PASS pyproject.toml
+PASS .github/PULL_REQUEST_TEMPLATE.md
+PASS .github/dependabot.yml
+PASS .github/workflows/ci.yml
+PASS .github/workflows/package_audit.yml
+PASS .github/workflows/release_dry_run.yml
+PASS .github/ISSUE_TEMPLATE/package_regression.yml
+PASS .github/ISSUE_TEMPLATE/safety_or_security_review.yml
+PASS tools/launcher_policy_audit.py
+PASS tools/secret_scan_lite.py
+PASS tools/requirements_trace_audit.py
+
+PASS README.md contains 'Nothing is installed automatically'
+PASS SECURITY.md contains 'Main launchers and diagnostics'
+PASS SAFETY.md contains 'Optional install scripts'
+PASS WORKPLAN_CURRENT_RUN.md contains 'Launcher-policy audit'
+
+SUMMARY
+------------------------------------------------------------------------
+SUMMARY: PASS

@@ -1,0 +1,76 @@
+{
+  "profile_name": "og_v5",
+  "runtime": {
+    "autosave_settings": false,
+    "diagnostics_on_startup": false,
+    "last_settings_path": null
+  },
+  "schema_version": "1.2",
+  "simulation": {
+    "circle_radius": 5,
+    "circle_speed_px_s": 300.0,
+    "enable_actual_collision_tracking": false,
+    "fps": 60,
+    "max_active_circles": 5000,
+    "prediction_mode": "swept_interval",
+    "random_seed": null,
+    "spawn_attempts_per_frame": 5,
+    "spawn_probability": 0.5,
+    "target_height": 200,
+    "target_speed_px_s": 180.0,
+    "target_width": 100
+  },
+  "ui": {
+    "autosave_layout": true,
+    "frontend": "qt",
+    "restore_last_session": true,
+    "theme": "system",
+    "ui_scale": 1.0
+  },
+  "visuals": {
+    "background_color": [
+      0,
+      0,
+      0
+    ],
+    "help_background_color": [
+      20,
+      20,
+      20
+    ],
+    "hud_color": [
+      220,
+      220,
+      220
+    ],
+    "overlay_color": [
+      120,
+      120,
+      120
+    ],
+    "predicted_collision_color": [
+      255,
+      0,
+      0
+    ],
+    "safe_color": [
+      0,
+      255,
+      0
+    ],
+    "show_help": false,
+    "show_hud": true,
+    "show_prediction_overlay": false,
+    "target_color": [
+      255,
+      255,
+      255
+    ]
+  },
+  "window": {
+    "caption": "Rain Problem - Collision Prediction",
+    "height": 600,
+    "resizable": true,
+    "width": 800
+  }
+}

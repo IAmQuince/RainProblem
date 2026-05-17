@@ -1,0 +1,195 @@
+{
+  "package_id": "20260516_04_lfo-shapes",
+  "project": "Rain Problem",
+  "requirements": [
+    {
+      "id": "REQ-PKG-001",
+      "status": "implemented",
+      "text": "Preserve the OG source as a frozen baseline."
+    },
+    {
+      "id": "REQ-PKG-002",
+      "status": "implemented",
+      "text": "Provide an importable Python package."
+    },
+    {
+      "id": "REQ-PKG-003",
+      "status": "implemented",
+      "text": "Provide GitHub-ready project metadata."
+    },
+    {
+      "id": "REQ-PKG-004",
+      "status": "implemented",
+      "text": "Provide seed-inspired governance, support, security, and CI files."
+    },
+    {
+      "id": "REQ-SIM-001",
+      "status": "implemented",
+      "text": "Preserve OG visual identity and classic frontend."
+    },
+    {
+      "id": "REQ-SIM-002",
+      "status": "implemented",
+      "text": "Support headless simulation."
+    },
+    {
+      "id": "REQ-PRED-001",
+      "status": "implemented",
+      "text": "Predict particle/target collision at spawn time."
+    },
+    {
+      "id": "REQ-PRED-002",
+      "status": "implemented",
+      "text": "Handle target wraparound interval cases."
+    },
+    {
+      "id": "REQ-PRED-003",
+      "status": "implemented",
+      "text": "Correct moving-front-face collisions using swept relative motion."
+    },
+    {
+      "id": "REQ-PRED-004",
+      "status": "implemented",
+      "text": "Retain legacy endpoint prediction for comparison."
+    },
+    {
+      "id": "REQ-UI-002",
+      "status": "implemented",
+      "text": "Provide dockable Qt GUI panels."
+    },
+    {
+      "id": "REQ-LAUNCH-001",
+      "status": "implemented",
+      "text": "Provide double-click Windows launcher."
+    },
+    {
+      "id": "REQ-EXP-001",
+      "status": "implemented",
+      "text": "Export PNG screenshots."
+    },
+    {
+      "id": "REQ-EXP-002",
+      "status": "implemented",
+      "text": "Export CSV snapshots."
+    },
+    {
+      "id": "REQ-PRED-005",
+      "status": "implemented",
+      "text": "Recompute active-particle prediction status before drawing each frame."
+    },
+    {
+      "id": "REQ-DIAG-002",
+      "status": "implemented",
+      "text": "Diagnostics shall verify internal package imports and required public helper symbols."
+    },
+    {
+      "id": "REQ-DIAG-003",
+      "status": "implemented",
+      "text": "Diagnostics shall verify Qt GUI module importability when PySide6 is installed."
+    },
+    {
+      "id": "REQ-LAUNCH-002",
+      "status": "implemented",
+      "text": "Windows launcher shall write a persistent launcher log and run diagnostics on failure."
+    },
+    {
+      "id": "REQ-LAUNCH-004",
+      "source": "R05 launcher cleanup sprint",
+      "status": "implemented",
+      "title": "Main launchers shall not install dependencies, upgrade pip, create virtual environments, or activate virtual environments.",
+      "verification": "TEST-LAUNCH-004"
+    },
+    {
+      "id": "REQ-PRED-013",
+      "source": "R05 launcher cleanup sprint",
+      "status": "implemented",
+      "title": "Default prediction shall continuously refresh active drop classification against visible target state.",
+      "verification": "TEST-PRED-013"
+    },
+    {
+      "id": "REQ-DIAG-004",
+      "source": "R05 launcher cleanup sprint",
+      "status": "implemented",
+      "title": "Diagnostics shall report launcher policy and package path status without modifying Python.",
+      "verification": "TEST-DIAG-004"
+    },
+    {
+      "id": "REQ-AUTO-001",
+      "source": "R05 lfo-shapes sprint",
+      "status": "implemented",
+      "title": "Support per-variable LFO automation channels with enable/disable state.",
+      "verification": "TEST-AUTO-001"
+    },
+    {
+      "id": "REQ-AUTO-002",
+      "source": "R05 lfo-shapes sprint",
+      "status": "implemented",
+      "title": "Support sine, triangle, square, saw, pulse, sample-hold noise, random-walk, and constant-offset waveforms.",
+      "verification": "TEST-AUTO-002"
+    },
+    {
+      "id": "REQ-AUTO-003",
+      "source": "R05 lfo-shapes sprint",
+      "status": "implemented",
+      "title": "Apply automation to effective runtime settings without mutating saved base settings.",
+      "verification": "TEST-AUTO-003"
+    },
+    {
+      "id": "REQ-PROF-001",
+      "source": "R05 lfo-shapes sprint",
+      "status": "implemented",
+      "title": "Save and load profile JSON files containing simulation settings, automation, custom shapes, education settings, and visual options.",
+      "verification": "TEST-PROF-001"
+    },
+    {
+      "id": "REQ-STAT-001",
+      "source": "R05 lfo-shapes sprint",
+      "status": "implemented",
+      "title": "Track live session statistics including hit rate, prediction accuracy, and per-shape hit counts.",
+      "verification": "TEST-STAT-001"
+    },
+    {
+      "id": "REQ-STAT-002",
+      "source": "R05 lfo-shapes sprint",
+      "status": "implemented",
+      "title": "Export statistics to CSV.",
+      "verification": "TEST-STAT-002"
+    },
+    {
+      "id": "REQ-SHAPE-001",
+      "source": "R05 lfo-shapes sprint",
+      "status": "implemented",
+      "title": "Provide rectangle, circle, and polygon custom obstacle shapes.",
+      "verification": "TEST-SHAPE-001"
+    },
+    {
+      "id": "REQ-SHAPE-002",
+      "source": "R05 lfo-shapes sprint",
+      "status": "implemented",
+      "title": "Detect circle collisions against custom polygon shapes.",
+      "verification": "TEST-SHAPE-002"
+    },
+    {
+      "id": "REQ-SHAPE-003",
+      "source": "R05 lfo-shapes sprint",
+      "status": "implemented",
+      "title": "Persist custom shapes in profile JSON.",
+      "verification": "TEST-SHAPE-003"
+    },
+    {
+      "id": "REQ-EDU-001",
+      "source": "R05 lfo-shapes sprint",
+      "status": "implemented",
+      "title": "Provide classroom mode with grid, legend, lesson notes, and explainable statistics.",
+      "verification": "TEST-EDU-001"
+    },
+    {
+      "id": "REQ-LAUNCH-005",
+      "source": "R05 lfo-shapes sprint",
+      "status": "implemented",
+      "title": "Maintain no-auto-install launcher policy after adding R05 features.",
+      "verification": "TEST-LAUNCH-005"
+    }
+  ],
+  "revision": "R05"
+}

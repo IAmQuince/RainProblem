@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+title: Rain Problem
+type: software
+version: 0.3.0
+message: "If you use this package, cite the repository release or package revision."
+authors:
+  - name: Rain Problem Contributors

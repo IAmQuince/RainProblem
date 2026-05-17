@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rain-problem"
+version = "0.5.0"
+description = "Collision-prediction rain simulation formalized from the OG Pygame prototype with explicit no-auto-install launch policy."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Rain Problem Contributors"}]
+keywords = ["pygame", "pyside6", "simulation", "collision-prediction", "education", "visualization"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Education",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Education",
+  "Topic :: Games/Entertainment :: Arcade",
+  "Topic :: Scientific/Engineering :: Visualization",
+]
+dependencies = []
+
+[project.optional-dependencies]
+gui = ["PySide6>=6.5"]
+graphics = ["pygame>=2.5"]
+packaging = ["pyinstaller>=6.0"]
+dev = ["pytest>=7.0"]
+full = ["PySide6>=6.5", "pygame>=2.5", "pytest>=7.0"]
+
+[project.scripts]
+rain-problem = "rain_problem.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

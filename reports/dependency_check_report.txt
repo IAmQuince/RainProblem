@@ -1,0 +1,28 @@
+{
+  "can_run_classic_pygame": false,
+  "can_run_dockable_gui": false,
+  "can_run_headless": true,
+  "executable": "/opt/pyvenv/bin/python",
+  "optional_dependencies": {
+    "PyInstaller": {
+      "available": false,
+      "purpose": "optional Windows executable build"
+    },
+    "PySide6": {
+      "available": false,
+      "purpose": "dockable Qt GUI"
+    },
+    "pygame": {
+      "available": false,
+      "purpose": "classic Pygame frontend"
+    },
+    "pytest": {
+      "available": true,
+      "purpose": "test runner"
+    }
+  },
+  "package_root": "/mnt/data/20260516_04_lfo-shapes",
+  "policy": "Inspection only. This tool never installs, downloads, upgrades pip, or creates a virtual environment.",
+  "python": "3.13.5 (main, Jun 25 2025, 18:55:22) [GCC 14.2.0]"
+}
+

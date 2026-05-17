@@ -1,0 +1,13 @@
+name: Safety or security review
+about: Request review of safety, security, dependency, or packaging risk
+title: "[Review]: "
+labels: [review]
+body:
+  - type: textarea
+    id: concern
+    attributes:
+      label: Concern
+  - type: textarea
+    id: proposed
+    attributes:
+      label: Proposed mitigation

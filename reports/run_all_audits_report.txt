@@ -1,0 +1,150 @@
+RUN ALL AUDITS REPORT
+========================================================================
+timestamp: 2026-05-16 22:39:22
+package_root: C:\Users\iaq16\Documents\Code\ForGitHub\RainProblem
+policy: no dependency installation
+
+COMMAND: C:\Program Files\Python313\python.exe tools/structure_audit.py
+PASS
+Required package files are present.
+RETURN_CODE: 0
+------------------------------------------------------------------------
+COMMAND: C:\Program Files\Python313\python.exe tools/dependency_audit.py
+{
+  "note": "PySide6 and pygame are optional extras. Headless tests intentionally pass without them.",
+  "optional_runtime_dependencies": {
+    "PySide6_gui": true,
+    "pygame_classic": true,
+    "pytest_dev": true
+  },
+  "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+  "required_runtime_dependencies": [],
+  "status": "PASS"
+}
+RETURN_CODE: 0
+------------------------------------------------------------------------
+COMMAND: C:\Program Files\Python313\python.exe tools/launcher_policy_audit.py
+LAUNCHER POLICY AUDIT REPORT
+========================================================================
+timestamp: 2026-05-16 22:39:22
+package_root: C:\Users\iaq16\Documents\Code\ForGitHub\RainProblem
+policy: main launchers and diagnostics inspect/report/launch only; installs are allowed only in optional_install_* or optional_create_venv_* scripts
+
+PASS build_windows_app.bat
+PASS check_dependencies.bat
+PASS launch_classic_pygame.bat
+PASS launch_dockable_gui.bat
+PASS launch_rain_problem.bat
+PASS optional_create_venv_for_developers.bat contains install/env commands but is explicitly optional
+PASS optional_install_developer_editable.bat contains install/env commands but is explicitly optional
+PASS optional_install_user_dependencies.bat contains install/env commands but is explicitly optional
+PASS run_diagnostics.bat
+PASS run_full_validation.bat
+PASS run_headless_smoke.bat
+PASS run_tests.bat
+
+WARNINGS
+------------------------------------------------------------------------
+PASS no ambiguous primary-launcher wording warnings
+
+SUMMARY
+------------------------------------------------------------------------
+SUMMARY: PASS
+RETURN_CODE: 0
+------------------------------------------------------------------------
+COMMAND: C:\Program Files\Python313\python.exe tools/feature_inventory_check.py
+PASS
+Required feature IDs are documented.
+RETURN_CODE: 0
+------------------------------------------------------------------------
+COMMAND: C:\Program Files\Python313\python.exe tools/requirements_trace_audit.py
+REQUIREMENTS TRACE AUDIT REPORT
+========================================================================
+timestamp: 2026-05-16 22:39:22
+
+PASS all 32 requirements have required traceability references
+
+SUMMARY
+------------------------------------------------------------------------
+SUMMARY: PASS
+RETURN_CODE: 0
+------------------------------------------------------------------------
+COMMAND: C:\Program Files\Python313\python.exe tools/repo_health_audit.py
+REPO HEALTH AUDIT REPORT
+========================================================================
+timestamp: 2026-05-16 22:39:22
+
+PASS README.md
+PASS README_START_HERE.md
+PASS CONTRIBUTING.md
+PASS CODE_OF_CONDUCT.md
+PASS SECURITY.md
+PASS SAFETY.md
+PASS SUPPORT.md
+PASS NOTICE.md
+PASS CITATION.cff
+PASS LICENSE
+PASS .gitignore
+PASS .gitattributes
+PASS .editorconfig
+PASS pyproject.toml
+PASS .github/PULL_REQUEST_TEMPLATE.md
+PASS .github/dependabot.yml
+PASS .github/workflows/ci.yml
+PASS .github/workflows/package_audit.yml
+PASS .github/workflows/release_dry_run.yml
+PASS .github/ISSUE_TEMPLATE/package_regression.yml
+PASS .github/ISSUE_TEMPLATE/safety_or_security_review.yml
+PASS tools/launcher_policy_audit.py
+PASS tools/secret_scan_lite.py
+PASS tools/requirements_trace_audit.py
+
+PASS README.md contains 'Nothing is installed automatically'
+PASS SECURITY.md contains 'Main launchers and diagnostics'
+PASS SAFETY.md contains 'Optional install scripts'
+PASS WORKPLAN_CURRENT_RUN.md contains 'Launcher-policy audit'
+
+SUMMARY
+------------------------------------------------------------------------
+SUMMARY: PASS
+RETURN_CODE: 0
+------------------------------------------------------------------------
+COMMAND: C:\Program Files\Python313\python.exe tools/secret_scan_lite.py
+SECRET SCAN LITE REPORT
+========================================================================
+timestamp: 2026-05-16 22:39:23
+
+PASS no configured secret-like patterns found
+
+SUMMARY
+------------------------------------------------------------------------
+SUMMARY: PASS
+RETURN_CODE: 0
+------------------------------------------------------------------------
+COMMAND: C:\Program Files\Python313\python.exe tools/run_headless_smoke.py --frames 300
+PASS
+{
+  "active_circles": 301,
+  "actual_collisions": 145,
+  "actual_misses": 291,
+  "current_predicted_collisions": 71,
+  "current_predicted_safe": 230,
+  "custom_shape_count": 0,
+  "elapsed_time_s": 5.0,
+  "expired": 420,
+  "false_negative_candidates": 0,
+  "false_positive_candidates": 0,
+  "frames": 300,
+  "height": 600,
+  "hit_rate_percent": 20.111,
+  "per_shape_stats": {},
+  "predicted_collisions": 207,
+  "predicted_safe": 514,
+  "prediction_accuracy_percent": 100.0,
+  "spawned": 721,
+  "target_x": 450.0,
+  "width": 800
+}
+RETURN_CODE: 0
+------------------------------------------------------------------------
+SUMMARY: PASS

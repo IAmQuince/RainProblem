@@ -1,0 +1,22 @@
+name: Package regression
+about: Report behavior that worked in an earlier package but broke now
+title: "[Regression]: "
+labels: [regression]
+body:
+  - type: input
+    id: package
+    attributes:
+      label: Package/revision
+      placeholder: 20260516_02_launcher-audit R03
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+  - type: textarea
+    id: observed
+    attributes:
+      label: Observed behavior
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostic report excerpt

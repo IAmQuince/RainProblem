@@ -1,0 +1,26 @@
+LAUNCHER POLICY AUDIT REPORT
+========================================================================
+timestamp: 2026-05-16 22:39:22
+package_root: C:\Users\iaq16\Documents\Code\ForGitHub\RainProblem
+policy: main launchers and diagnostics inspect/report/launch only; installs are allowed only in optional_install_* or optional_create_venv_* scripts
+
+PASS build_windows_app.bat
+PASS check_dependencies.bat
+PASS launch_classic_pygame.bat
+PASS launch_dockable_gui.bat
+PASS launch_rain_problem.bat
+PASS optional_create_venv_for_developers.bat contains install/env commands but is explicitly optional
+PASS optional_install_developer_editable.bat contains install/env commands but is explicitly optional
+PASS optional_install_user_dependencies.bat contains install/env commands but is explicitly optional
+PASS run_diagnostics.bat
+PASS run_full_validation.bat
+PASS run_headless_smoke.bat
+PASS run_tests.bat
+
+WARNINGS
+------------------------------------------------------------------------
+PASS no ambiguous primary-launcher wording warnings
+
+SUMMARY
+------------------------------------------------------------------------
+SUMMARY: PASS

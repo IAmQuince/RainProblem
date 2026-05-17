@@ -1,0 +1,16 @@
+{
+  "active_circles": 27,
+  "actual_collisions": 0,
+  "current_predicted_collisions": 7,
+  "current_predicted_safe": 20,
+  "expired": 0,
+  "false_negative_candidates": 0,
+  "false_positive_candidates": 0,
+  "frames": 10,
+  "height": 600,
+  "predicted_collisions": 7,
+  "predicted_safe": 20,
+  "spawned": 27,
+  "target_x": 380.0,
+  "width": 800
+}

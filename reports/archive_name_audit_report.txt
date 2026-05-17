@@ -1,0 +1,12 @@
+ARCHIVE NAME AUDIT REPORT
+========================================================================
+timestamp: 2026-05-17 01:36:05
+archive: /mnt/data/20260516_04_lfo-shapes.zip
+
+expected_root: 20260516_04_lfo-shapes
+roots_found: ['20260516_04_lfo-shapes']
+PASS archive basename matches single internal root folder
+
+SUMMARY
+------------------------------------------------------------------------
+SUMMARY: PASS
